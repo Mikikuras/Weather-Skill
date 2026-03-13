@@ -1,0 +1,77 @@
+{
+  "skill_name": "weather",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "What's the weather like in Hoboken, NJ right now?",
+      "expected_output": "Current weather conditions for Hoboken, NJ including temperature, conditions, humidity, and wind.",
+      "files": [],
+      "assertions": [
+        {
+          "text": "Output includes a temperature value (°F or °C)",
+          "name": "includes-temperature"
+        },
+        {
+          "text": "Output mentions 'Hoboken' as the location",
+          "name": "mentions-location"
+        },
+        {
+          "text": "Output mentions weather conditions (e.g. sunny, cloudy, rain)",
+          "name": "includes-conditions"
+        },
+        {
+          "text": "Output uses emoji formatting (📍, weather emoji, 🌡, etc.)",
+          "name": "uses-emoji-formatting"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "prompt": "Should I bring an umbrella today? I'm in London.",
+      "expected_output": "Current weather for London with a direct answer to whether an umbrella is needed.",
+      "files": [],
+      "assertions": [
+        {
+          "text": "Output includes a temperature value",
+          "name": "includes-temperature"
+        },
+        {
+          "text": "Output directly answers yes or no about bringing an umbrella",
+          "name": "answers-umbrella-question"
+        },
+        {
+          "text": "Output mentions precipitation or rain in the conditions",
+          "name": "mentions-rain"
+        },
+        {
+          "text": "Output uses emoji formatting",
+          "name": "uses-emoji-formatting"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "weather tokyo",
+      "expected_output": "Current weather conditions for Tokyo, Japan.",
+      "files": [],
+      "assertions": [
+        {
+          "text": "Output includes a temperature value",
+          "name": "includes-temperature"
+        },
+        {
+          "text": "Output mentions Tokyo or Japan as the location",
+          "name": "mentions-location"
+        },
+        {
+          "text": "Output uses emoji formatting",
+          "name": "uses-emoji-formatting"
+        },
+        {
+          "text": "Output notes any location ambiguity or resolution details if applicable",
+          "name": "notes-location-resolution"
+        }
+      ]
+    }
+  ]
+}
